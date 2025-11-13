@@ -1,0 +1,17 @@
+// root
+:root {
+	--index: calc(1vw + 1vh);
+	--blue: #3442E1;
+	--burger-width: #{rem(25)};
+	--burger-height: #{rem(20)};
+	--burger-line-height: #{rem(3)};
+	--burger-color: #3442E1;
+
+	--font-primary: 'GothamPro',
+		sans-serif;
+	--primary-color: #91C4D9;
+	--second-collor: #E38AA8;
+}
+
+// transition
+$hover-trans: 0.4s;
